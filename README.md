@@ -1,4 +1,4 @@
-**Prototype demo video:** https://drive.google.com/file/d/1GqbxKwm0p1fjLY-Ck0aq07g7uncu3NhY/view?usp=drivesdk
+**Prototype demo video:** https://drive.google.com/file/d/1l2wOVLzp2cpIQbWAZVtChNIs_9SRoPef/view?usp=drivesdk
 # incs508-ws26-makerloan
 
 **Course:** INCS508 Requirements Engineering, Winter 2026 — German International University
